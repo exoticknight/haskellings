@@ -1,10 +1,159 @@
 # name	path	mode	hint
-variables1	exercises/01_basics/variables1.hs	run	Hint: bind an Int with let, then print it.
-functions1	exercises/01_basics/functions1.hs	run	Hint: define 'double x = x * 2', then use it.
-types1	exercises/01_basics/types1.hs	run	Hint: add type signatures like 'greet :: String -> String'.
-lists1	exercises/02_lists/lists1.hs	run	Hint: use 'sum' function, e.g. 'print (sum numbers)'.
-pattern1	exercises/03_pattern/pattern1.hs	run	Hint: 'first (x:_) = x'.
-recursion1	exercises/04_recursion/recursion1.hs	run	Hint: factorial 0 = 1; factorial n = n * factorial (n-1).
-guards1	exercises/05_guards/guards1.hs	run	Hint: use guards with '|', e.g. 'grade s | s >= 90 = ...'.
-hof1	exercises/06_hof/hof1.hs	run	Hint: use 'map' and 'filter', e.g. 'map (*2) nums'.
-maybe1	exercises/07_datatypes/maybe1.hs	run	Hint: 'safeHead [] = Nothing; safeHead (x:_) = Just x'.
+hello1	exercises/01_basics/hello1.hs	run	Hint: use putStrLn "Hello, Haskell!"
+hello2	exercises/01_basics/hello2.hs	run	Hint: use two putStrLn calls
+literals1	exercises/01_basics/literals1.hs	run	Hint: print (42 :: Int)
+literals2	exercises/01_basics/literals2.hs	run	Hint: print (3.14159 :: Double)
+literals3	exercises/01_basics/literals3.hs	run	Hint: print 'X' and print "Haskell"
+bool1	exercises/01_basics/bool1.hs	run	Hint: print True and print False
+operators1	exercises/01_basics/operators1.hs	run	Hint: use div: 17 `div` 5
+operators2	exercises/01_basics/operators2.hs	run	Hint: use ==, /=, <, > operators
+operators3	exercises/01_basics/operators3.hs	run	Hint: use &&, ||, not
+variables1	exercises/01_basics/variables1.hs	run	Hint: let x = 42 in print (x + 8)
+variables2	exercises/01_basics/variables2.hs	run	Hint: let a=1; b=2; c=3 in a+b+c
+comment1	exercises/01_basics/comment1.hs	run	Hint: use -- for single line and {--} for multi-line
+funcDef1	exercises/02_functions/funcDef1.hs	run	Hint: double x = x * 2
+funcDef2	exercises/02_functions/funcDef2.hs	run	Hint: add a b = a + b
+funcDef3	exercises/02_functions/funcDef3.hs	run	Hint: greet :: String -> String
+funcDef4	exercises/02_functions/funcDef4.hs	run	Hint: complete the where clause
+funcDef5	exercises/02_functions/funcDef5.hs	run	Hint: use let with semicolons
+lambda1	exercises/02_functions/lambda1.hs	run	Hint: use \x -> x + 1
+lambda2	exercises/02_functions/lambda2.hs	run	Hint: use \x y -> x + y
+section1	exercises/02_functions/section1.hs	run	Hint: use (2+) and (+2)
+compose1	exercises/02_functions/compose1.hs	run	Hint: use (f . g) for composition
+pipeline1	exercises/02_functions/pipeline1.hs	run	Hint: $ applies function to expression
+listBasics1	exercises/03_lists/listBasics1.hs	run	Hint: create [1,2,3,4,5]
+listBasics2	exercises/03_lists/listBasics2.hs	run	Hint: use [1..10] and ['a'..'z']
+listBasics3	exercises/03_lists/listBasics3.hs	run	Hint: use [2,4..20] and [10,9..1]
+listBasics4	exercises/03_lists/listBasics4.hs	run	Hint: take 10 [1..]
+listOps1	exercises/03_lists/listOps1.hs	run	Hint: use head, tail, last, init
+listOps2	exercises/03_lists/listOps2.hs	run	Hint: use null and length
+listOps3	exercises/03_lists/listOps3.hs	run	Hint: use !! for indexing
+listOps4	exercises/03_lists/listOps4.hs	run	Hint: use ++ and : operators
+string1	exercises/03_lists/string1.hs	run	Hint: String is [Char]
+string2	exercises/03_lists/string2.hs	run	Hint: use length, reverse, ++
+listComp1	exercises/03_lists/listComp1.hs	run	Hint: [x*2 | x <- [1..5]]
+listComp2	exercises/03_lists/listComp2.hs	run	Hint: multiple guards in comprehension
+pattern1	exercises/04_patterns/pattern1.hs	run	Hint: match 0 with isZero 0 = "Zero"
+pattern2	exercises/04_patterns/pattern2.hs	run	Hint: first (x:_) = x
+pattern3	exercises/04_patterns/pattern3.hs	run	Hint: myFst (a,_) = a
+pattern4	exercises/04_patterns/pattern4.hs	run	Hint: use as pattern x@(h:t)
+pattern5	exercises/04_patterns/pattern5.hs	run	Hint: use _ wildcard to match anything
+recursion1	exercises/04_patterns/recursion1.hs	run	Hint: factorial 0 = 1; factorial n = n * factorial (n-1)
+recursion2	exercises/04_patterns/recursion2.hs	run	Hint: sum' [] = 0; sum' (x:xs) = x + sum' xs
+recursion3	exercises/04_patterns/recursion3.hs	run	Hint: power _ 0 = 1; power x n = x * power x (n-1)
+recursion4	exercises/04_patterns/recursion4.hs	run	Hint: fib 0 = 0; fib 1 = 1; fib n = fib (n-1) + fib (n-2)
+recursion5	exercises/04_patterns/recursion5.hs	run	Hint: use accumulator in go function
+recursion6	exercises/04_patterns/recursion6.hs	run	Hint: mutual recursion between even' and odd'
+recursion7	exercises/04_patterns/recursion7.hs	run	Hint: map' _ [] = []; map' f (x:xs) = f x : map' f xs
+guard1	exercises/05_guards/guard1.hs	run	Hint: use | for guards: | s >= 90 = 'A'
+guard2	exercises/05_guards/guard2.hs	run	Hint: bmi = weight / height^2
+guard3	exercises/05_guards/guard3.hs	run	Hint: sign n | n > 0 = 1 | n < 0 = -1 | otherwise = 0
+guard4	exercises/05_guards/guard4.hs	run	Hint: combine where and guards
+case1	exercises/05_guards/case1.hs	run	Hint: use case expression with pattern matching
+case2	exercises/05_guards/case2.hs	run	Hint: case m of Just n -> n; Nothing -> 0
+case3	exercises/05_guards/case3.hs	run	Hint: pattern match on list in case
+cond1	exercises/05_guards/cond1.hs	run	Hint: if-then-else is an expression
+hof1	exercises/06_hof/hof1.hs	run	Hint: map (*2) doubles each element
+hof2	exercises/06_hof/hof2.hs	run	Hint: filter even keeps even numbers
+hof3	exercises/06_hof/hof3.hs	run	Hint: foldl accumulates from left
+hof4	exercises/06_hof/hof4.hs	run	Hint: foldr accumulates from right
+hof5	exercises/06_hof/hof5.hs	run	Hint: foldl1 uses first element as initial
+hof6	exercises/06_hof/hof6.hs	run	Hint: any/all check predicates
+hof7	exercises/06_hof/hof7.hs	run	Hint: takeWhile/dropWhile work on conditions
+hof8	exercises/06_hof/hof8.hs	run	Hint: zip pairs lists, unzip unpairs
+hof9	exercises/06_hof/hof9.hs	run	Hint: curry converts tuples to curried function
+hof10	exercises/06_hof/hof10.hs	run	Hint: flip reverses argument order
+data1	exercises/07_datatypes/data1.hs	run	Hint: define data Color = Red | Green | Blue
+data2	exercises/07_datatypes/data2.hs	run	Hint: pattern match on Shape constructors
+data3	exercises/07_datatypes/data3.hs	run	Hint: Circle has no params, Rectangle has two
+data4	exercises/07_datatypes/data4.hs	run	Hint: Circle Double means radius as Double
+data5	exercises/07_datatypes/data5.hs	run	Hint: use record syntax Person { name :: String, age :: Int }
+data6	exercises/07_datatypes/data6.hs	run	Hint: access fields with name field and age field
+data7	exercises/07_datatypes/data7.hs	run	Hint: Maybe a = Nothing | Just a
+data8	exercises/07_datatypes/data8.hs	run	Hint: safeHead [] = Nothing; safeHead (x:_) = Just x
+data9	exercises/07_datatypes/data9.hs	run	Hint: Either a b = Left a | Right b
+data10	exercises/07_datatypes/data10.hs	run	Hint: safeDiv _ 0 = Left "error"; safeDiv x y = Right (x `div` y)
+data11	exercises/07_datatypes/data11.hs	run	Hint: recursive data type: Nil | Cons a (List a)
+data12	exercises/07_datatypes/data12.hs	run	Hint: Tree a = Leaf a | Node (Tree a) (Tree a)
+class1	exercises/08_typeclasses/class1.hs	run	Hint: class Eq' a where defines methods
+class2	exercises/08_typeclasses/class2.hs	run	Hint: instance Eq' Bool' where define (==')
+class3	exercises/08_typeclasses/class3.hs	run	Hint: implement (==) for TrafficLight
+class4	exercises/08_typeclasses/class4.hs	run	Hint: compare Low _ = LT; compare Medium Low = GT; etc
+class5	exercises/08_typeclasses/class5.hs	run	Hint: show Red = "Red"
+class6	exercises/08_typeclasses/class6.hs	run	Hint: read "42" :: Int parses string to Int
+class7	exercises/08_typeclasses/class7.hs	run	Hint: implement (+), (-), (*) for Point
+class8	exercises/08_typeclasses/class8.hs	run	Hint: allEqual [] = True; allEqual (x:xs) = all (==x) xs
+class9	exercises/08_typeclasses/class9.hs	run	Hint: deriving (Eq, Show, Ord)
+class10	exercises/08_typeclasses/class10.hs	run	Hint: class Printable a where printIt :: a -> String
+class11	exercises/08_typeclasses/class11.hs	run	Hint: Ord requires Eq as superclass
+class12	exercises/08_typeclasses/class12.hs	run	Hint: mempty' = []; mappend' = (++)
+io1	exercises/09_io/io1.hs	run	Hint: putStrLn prints strings with newline
+io2	exercises/09_io/io2.hs	run	Hint: multiple putStrLn calls
+io3	exercises/09_io/io3.hs	run	Hint: print works for Show instances
+io4	exercises/09_io/io4.hs	run	Hint: getLine reads input; use <- to extract value
+io5	exercises/09_io/io5.hs	run	Hint: pure functions outside IO
+io6	exercises/09_io/io6.hs	run	Hint: use do notation with <- for multiple inputs
+io7	exercises/09_io/io7.hs	run	Hint: return wraps pure value in IO
+io8	exercises/09_io/io8.hs	run	Hint: chain multiple getLine calls
+io9	exercises/09_io/io9.hs	run	Hint: use reads to parse string to number
+io10	exercises/09_io/io10.hs	run	Hint: when condition $ action
+monad1	exercises/10_monads/monad1.hs	run	Hint: class Monad m where (>>=) and return
+monad2	exercises/10_monads/monad2.hs	run	Hint: Nothing >>= _ = Nothing
+monad3	exercises/10_monads/monad3.hs	run	Hint: use do notation with Maybe
+monad4	exercises/10_monads/monad4.hs	run	Hint: use do notation with Either
+monad5	exercises/10_monads/monad5.hs	run	Hint: [1,2] >>= \x -> [x, x*2]
+monad6	exercises/10_monads/monad6.hs	run	Hint: return a >>= f should equal f a
+monad7	exercises/10_monads/monad7.hs	run	Hint: m >>= return should equal m
+monad8	exercises/10_monads/monad8.hs	run	Hint: (f >=> g) >=> h = f >=> (g >=> h)
+monad9	exercises/10_monads/monad9.hs	run	Hint: (<*>) applies wrapped function to wrapped value
+monad10	exercises/10_monads/monad10.hs	run	Hint: chain multiple safeHead >>= calls
+functor1	exercises/11_functors/functor1.hs	run	Hint: class Functor f where fmap :: (a->b) -> f a -> f b
+functor2	exercises/11_functors/functor2.hs	run	Hint: fmap (+1) works on Maybe and lists
+functor3	exercises/11_functors/functor3.hs	run	Hint: fmap id = id (first functor law)
+functor4	exercises/11_functors/functor4.hs	run	Hint: fmap (f . g) = fmap f . fmap g (second law)
+applicative1	exercises/11_functors/applicative1.hs	run	Hint: pure wraps value; (<*>) applies wrapped function
+applicative2	exercises/11_functors/applicative2.hs	run	Hint: Just (+1) <*> Just 5 = Just 6
+applicative3	exercises/11_functors/applicative3.hs	run	Hint: list of functions applied to list of values
+applicative4	exercises/11_functors/applicative4.hs	run	Hint: liftA2 (+) applies binary function to two applicatives
+error1	exercises/12_error/error1.hs	run	Hint: chain Maybe with >>=
+error2	exercises/12_error/error2.hs	run	Hint: catMaybes extracts Just values
+error3	exercises/12_error/error3.hs	run	Hint: fromMaybe default MaybeValue
+error4	exercises/12_error/error4.hs	run	Hint: Either propagates Left errors
+error5	exercises/12_error/error5.hs	run	Hint: either :: (a->c) -> (b->c) -> Either a b -> c
+error6	exercises/12_error/error6.hs	run	Hint: partitionEithers separates Left and Right
+error7	exercises/12_error/error7.hs	run	Hint: custom error data type with multiple constructors
+error8	exercises/12_error/error8.hs	run	Hint: error throws runtime exception
+lib1	exercises/13_libraries/lib1.hs	run	Hint: intersperse inserts between elements; intercalate joins list
+lib2	exercises/13_libraries/lib2.hs	run	Hint: transpose swaps rows and columns
+lib3	exercises/13_libraries/lib3.hs	run	Hint: permutations generates all orderings; sort sorts
+lib4	exercises/13_libraries/lib4.hs	run	Hint: group groups equal adjacent; inits/tails
+lib5	exercises/13_libraries/lib5.hs	run	Hint: isLetter, isDigit, isUpper, isLower classify chars
+lib6	exercises/13_libraries/lib6.hs	run	Hint: toUpper/tolower convert case; ord/chr for code point
+lib7	exercises/13_libraries/lib7.hs	run	Hint: maybe default function JustValue
+lib8	exercises/13_libraries/lib8.hs	run	Hint: mapMaybe transforms while filtering
+lib9	exercises/13_libraries/lib9.hs	run	Hint: partitionEithers separates Left and Right values
+lib10	exercises/13_libraries/lib10.hs	run	Hint: lefts/rights extract values; either processes Either
+mod1	exercises/14_modules/mod1.hs	run	Hint: module MyModule exports functions
+mod2	exercises/14_modules/mod2.hs	run	Hint: import Data.List
+mod3	exercises/14_modules/mod3.hs	run	Hint: import qualified Data.Map as M
+mod4	exercises/14_modules/mod4.hs	run	Hint: hiding excludes specific imports
+mod5	exercises/14_modules/mod5.hs	run	Hint: module MyExport (double, triple) exports selectively
+mod6	exercises/14_modules/mod6.hs	run	Hint: Data.Tuple, Data.Bits standard libraries
+adv1	exercises/15_advanced/adv1.hs	run	Hint: newtype is runtime-cost-free wrapper
+adv2	exercises/15_advanced/adv2.hs	run	Hint: type creates alias, not new type
+adv3	exercises/15_advanced/adv3.hs	run	Hint: infinite lists: [1..], repeat, cycle
+adv4	exercises/15_advanced/adv4.hs	run	Hint: && and || are lazy in second argument
+adv5	exercises/15_advanced/adv5.hs	run	Hint: ! pattern forces strict evaluation
+adv6	exercises/15_advanced/adv6.hs	run	Hint: Functor and Applicative instances for custom type
+adv7	exercises/15_advanced/adv7.hs	run	Hint: multi-parameter type class with multiple instances
+adv8	exercises/15_advanced/adv8.hs	run	Hint: flexible instance for type constructor
+prac1	exercises/16_practical/prac1.hs	run	Hint: simple calculator with reads
+prac2	exercises/16_practical/prac2.hs	run	Hint: word count with lines, words, length
+prac3	exercises/16_practical/prac3.hs	run	Hint: contact list as association list
+prac4	exercises/16_practical/prac4.hs	run	Hint: simple expression evaluator
+prac5	exercises/16_practical/prac5.hs	run	Hint: splitOn ',' to parse CSV
+prac6	exercises/16_practical/prac6.hs	run	Hint: System.Directory.listDirectory
+prac7	exercises/16_practical/prac7.hs	run	Hint: record syntax with data deriving
+prac8	exercises/16_practical/prac8.hs	run	Hint: threadDelay creates pause
+prac9	exercises/16_practical/prac9.hs	run	Hint: Tic-Tac-Toe board as nested list
+prac10	exercises/16_practical/prac10.hs	run	Hint: simple markdown parser using pattern matching
