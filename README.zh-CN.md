@@ -135,3 +135,7 @@ macOS / Linux 可使用包装脚本：
 ```bash
 cabal test
 ```
+
+## 9. 贡献
+
+本项目采用 AI coding 开发模式。欢迎使用 AI coding 进行贡献！请使用最高规格的模型进行贡献。

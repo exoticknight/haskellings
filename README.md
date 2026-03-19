@@ -135,3 +135,7 @@ Run tests:
 ```bash
 cabal test
 ```
+
+## 9. Contributing
+
+This project embraces AI-assisted development. Contributions via AI coding are welcome! Please use the highest-specification models available when contributing.
