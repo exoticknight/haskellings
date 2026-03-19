@@ -1,0 +1,6 @@
+.haskellings/
+dist-newstyle/
+*.o
+*.hi
+*.exe
+.trae/

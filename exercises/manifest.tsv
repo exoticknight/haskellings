@@ -1,0 +1,10 @@
+# name	path	mode	hint
+variables1	exercises/01_basics/variables1.hs	run	Hint: bind an Int with let, then print it.
+functions1	exercises/01_basics/functions1.hs	run	Hint: define 'double x = x * 2', then use it.
+types1	exercises/01_basics/types1.hs	run	Hint: add type signatures like 'greet :: String -> String'.
+lists1	exercises/02_lists/lists1.hs	run	Hint: use 'sum' function, e.g. 'print (sum numbers)'.
+pattern1	exercises/03_pattern/pattern1.hs	run	Hint: 'first (x:_) = x'.
+recursion1	exercises/04_recursion/recursion1.hs	run	Hint: factorial 0 = 1; factorial n = n * factorial (n-1).
+guards1	exercises/05_guards/guards1.hs	run	Hint: use guards with '|', e.g. 'grade s | s >= 90 = ...'.
+hof1	exercises/06_hof/hof1.hs	run	Hint: use 'map' and 'filter', e.g. 'map (*2) nums'.
+maybe1	exercises/07_datatypes/maybe1.hs	run	Hint: 'safeHead [] = Nothing; safeHead (x:_) = Just x'.
