@@ -1,3 +1,4 @@
+{-# LANGUAGE MultiParamTypeClasses #-}
 module Main (main) where
 
 class Foo a b where
@@ -11,5 +12,5 @@ instance Foo Int Bool where
 main :: IO ()
 main = do
   -- I AM NOT DONE
-  print (foo 0 True)
-  print (foo 1 False)
+  print (foo (0 :: Int) True)
+  print (foo (1 :: Int) False)

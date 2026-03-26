@@ -1,9 +1,13 @@
 module Main (main) where
 
-import Data.List.Split (splitOn)
+splitOnComma :: String -> [String]
+splitOnComma [] = [""]
+splitOnComma s = case break (== ',') s of
+  (word, ',':rest) -> word : splitOnComma rest
+  (word, _)        -> [word]
 
 parseCSV :: String -> [[String]]
-parseCSV = map (splitOn ",")
+parseCSV = map splitOnComma . lines
 
 main :: IO ()
 main = do

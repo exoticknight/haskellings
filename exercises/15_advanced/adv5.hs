@@ -1,10 +1,11 @@
+{-# LANGUAGE BangPatterns #-}
 module Main (main) where
 
-{-# LANGUAGE BangPatterns #-}
-
 sumStrict :: [Int] -> Int
-sumStrict [] = 0
-sumStrict (!x:xs) = x + sumStrict xs
+sumStrict = go 0
+  where
+    go !acc [] = acc
+    go !acc (x:xs) = go (acc + x) xs
 
 main :: IO ()
 main = do

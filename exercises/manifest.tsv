@@ -55,7 +55,7 @@ case3	exercises/05_guards/case3.hs	run	Hint: pattern match on list in case
 cond1	exercises/05_guards/cond1.hs	run	Hint: if-then-else is an expression
 hof1	exercises/06_hof/hof1.hs	run	Hint: map (*2) doubles each element
 hof2	exercises/06_hof/hof2.hs	run	Hint: filter even keeps even numbers
-hof3	exercises/06_hof/hof3.hs	run	Hint: foldl accumulates from left
+hof3	exercises/06_hof/hof3.hs	run	Hint: foldl' accumulates from left strictly
 hof4	exercises/06_hof/hof4.hs	run	Hint: foldr accumulates from right
 hof5	exercises/06_hof/hof5.hs	run	Hint: foldl1 uses first element as initial
 hof6	exercises/06_hof/hof6.hs	run	Hint: any/all check predicates
@@ -75,6 +75,8 @@ data9	exercises/07_datatypes/data9.hs	run	Hint: Either a b = Left a | Right b
 data10	exercises/07_datatypes/data10.hs	run	Hint: safeDiv _ 0 = Left "error"; safeDiv x y = Right (x `div` y)
 data11	exercises/07_datatypes/data11.hs	run	Hint: recursive data type: Nil | Cons a (List a)
 data12	exercises/07_datatypes/data12.hs	run	Hint: Tree a = Leaf a | Node (Tree a) (Tree a)
+data13	exercises/07_datatypes/data13.hs	run	Hint: RecordWildCards Person{..} brings fields into scope
+data14	exercises/07_datatypes/data14.hs	run	Hint: OverloadedRecordDot allows p.name access
 class1	exercises/08_typeclasses/class1.hs	run	Hint: class Eq' a where defines methods
 class2	exercises/08_typeclasses/class2.hs	run	Hint: instance Eq' Bool' where define (==')
 class3	exercises/08_typeclasses/class3.hs	run	Hint: implement (==) for TrafficLight
@@ -115,6 +117,8 @@ applicative1	exercises/11_functors/applicative1.hs	run	Hint: pure wraps value; (
 applicative2	exercises/11_functors/applicative2.hs	run	Hint: Just (+1) <*> Just 5 = Just 6
 applicative3	exercises/11_functors/applicative3.hs	run	Hint: list of functions applied to list of values
 applicative4	exercises/11_functors/applicative4.hs	run	Hint: liftA2 (+) applies binary function to two applicatives
+foldable1	exercises/11_functors/foldable1.hs	run	Hint: foldMap requires a Monoid to fold a structure
+traversable1	exercises/11_functors/traversable1.hs	run	Hint: traverse and sequenceA perform effects while mapping
 error1	exercises/12_error/error1.hs	run	Hint: chain Maybe with >>=
 error2	exercises/12_error/error2.hs	run	Hint: catMaybes extracts Just values
 error3	exercises/12_error/error3.hs	run	Hint: fromMaybe default MaybeValue
@@ -133,6 +137,7 @@ lib7	exercises/13_libraries/lib7.hs	run	Hint: maybe default function JustValue
 lib8	exercises/13_libraries/lib8.hs	run	Hint: mapMaybe transforms while filtering
 lib9	exercises/13_libraries/lib9.hs	run	Hint: partitionEithers separates Left and Right values
 lib10	exercises/13_libraries/lib10.hs	run	Hint: lefts/rights extract values; either processes Either
+lib11	exercises/13_libraries/lib11.hs	run	Hint: use OverloadedStrings and Data.Text.IO for efficient text
 mod1	exercises/14_modules/mod1.hs	run	Hint: module MyModule exports functions
 mod2	exercises/14_modules/mod2.hs	run	Hint: import Data.List
 mod3	exercises/14_modules/mod3.hs	run	Hint: import qualified Data.Map as M
@@ -143,17 +148,20 @@ adv1	exercises/15_advanced/adv1.hs	run	Hint: newtype is runtime-cost-free wrappe
 adv2	exercises/15_advanced/adv2.hs	run	Hint: type creates alias, not new type
 adv3	exercises/15_advanced/adv3.hs	run	Hint: infinite lists: [1..], repeat, cycle
 adv4	exercises/15_advanced/adv4.hs	run	Hint: && and || are lazy in second argument
-adv5	exercises/15_advanced/adv5.hs	run	Hint: ! pattern forces strict evaluation
+adv5	exercises/15_advanced/adv5.hs	run	Hint: use ! on the accumulator in a helper function
 adv6	exercises/15_advanced/adv6.hs	run	Hint: Functor and Applicative instances for custom type
 adv7	exercises/15_advanced/adv7.hs	run	Hint: multi-parameter type class with multiple instances
 adv8	exercises/15_advanced/adv8.hs	run	Hint: flexible instance for type constructor
+adv9	exercises/15_advanced/adv9.hs	run	Hint: Reader monad for implicit environment
+adv10	exercises/15_advanced/adv10.hs	run	Hint: State monad for state threading
 prac1	exercises/16_practical/prac1.hs	run	Hint: simple calculator with reads
 prac2	exercises/16_practical/prac2.hs	run	Hint: word count with lines, words, length
 prac3	exercises/16_practical/prac3.hs	run	Hint: contact list as association list
 prac4	exercises/16_practical/prac4.hs	run	Hint: simple expression evaluator
-prac5	exercises/16_practical/prac5.hs	run	Hint: splitOn ',' to parse CSV
+prac5	exercises/16_practical/prac5.hs	run	Hint: use break and lines to parse CSV
 prac6	exercises/16_practical/prac6.hs	run	Hint: System.Directory.listDirectory
 prac7	exercises/16_practical/prac7.hs	run	Hint: record syntax with data deriving
 prac8	exercises/16_practical/prac8.hs	run	Hint: threadDelay creates pause
 prac9	exercises/16_practical/prac9.hs	run	Hint: Tic-Tac-Toe board as nested list
 prac10	exercises/16_practical/prac10.hs	run	Hint: simple markdown parser using pattern matching
+prac11	exercises/16_practical/prac11.hs	run	Hint: ReaderT and Text for a CLI app architecture
